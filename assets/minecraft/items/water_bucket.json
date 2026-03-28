@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/water_bucket"}}],"fallback":{"type":"model","model":"item/water_bucket"}}}

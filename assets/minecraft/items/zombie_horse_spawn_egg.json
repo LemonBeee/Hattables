@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/mob_eggs/zombie_horse"}}],"fallback":{"type":"model","model":"item/zombie_horse_spawn_egg"}}}

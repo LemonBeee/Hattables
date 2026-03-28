@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/mob_eggs/piglin_brute"}}],"fallback":{"type":"model","model":"item/piglin_brute_spawn_egg"}}}

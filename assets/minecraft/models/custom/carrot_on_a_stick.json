@@ -1,0 +1,1 @@
+{"parent":"minecraft:item/handheld_rod","texture_size":[32,32],"textures":{"layer0":"custom/carrot_on_a_stick"},"display":{"head":{"rotation":[0,90,0],"translation":[0,13,-9.75],"scale":[1.15,1.15,1]}}}

@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/mob_eggs/salmon"}}],"fallback":{"type":"model","model":"item/salmon_spawn_egg"}}}

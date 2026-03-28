@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/milk_bucket"}}],"fallback":{"type":"model","model":"item/milk_bucket"}}}

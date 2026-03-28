@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/beetroot_soup"}}],"fallback":{"type":"model","model":"item/bowl"}}}

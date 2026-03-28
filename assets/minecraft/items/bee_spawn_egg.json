@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"condition","property":"has_component","component":"custom_name","on_true":{"type":"model","model":"custom/mob_eggs/bee_big"},"on_false":{"type":"model","model":"custom/mob_eggs/bee"}}}],"fallback":{"type":"model","model":"item/bee_spawn_egg"}}}

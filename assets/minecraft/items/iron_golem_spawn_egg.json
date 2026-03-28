@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/mob_eggs/iron_golem"}}],"fallback":{"type":"model","model":"item/iron_golem_spawn_egg"}}}

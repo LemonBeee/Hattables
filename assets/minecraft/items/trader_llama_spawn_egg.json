@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/mob_eggs/trader_llama"}}],"fallback":{"type":"model","model":"item/trader_llama_spawn_egg"}}}

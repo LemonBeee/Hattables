@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/carrot_on_a_stick"}}],"fallback":{"type":"model","model":"item/carrot_on_a_stick"}}}

@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/mob_eggs/wandering_trader"}}],"fallback":{"type":"model","model":"item/wandering_trader_spawn_egg"}}}

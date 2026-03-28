@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/mob_eggs/ender_dragon"}}],"fallback":{"type":"model","model":"item/ender_dragon_spawn_egg"}}}

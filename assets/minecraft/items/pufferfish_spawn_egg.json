@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/mob_eggs/pufferfish"}}],"fallback":{"type":"model","model":"item/pufferfish_spawn_egg"}}}

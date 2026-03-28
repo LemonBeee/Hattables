@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/mob_eggs/camel_husk"}}],"fallback":{"type":"model","model":"item/camel_husk_spawn_egg"}}}

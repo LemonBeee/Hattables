@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/mob_eggs/spider"}}],"fallback":{"type":"model","model":"item/spider_spawn_egg"}}}

@@ -1,0 +1,1 @@
+{"model":{"type":"select","property":"display_context","cases":[{"when":"head","model":{"type":"model","model":"custom/mob_eggs/zombie_villager"}}],"fallback":{"type":"model","model":"item/zombie_villager_spawn_egg"}}}
